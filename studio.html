@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JML Studio — Cinematic Wedding &amp; Event Films</title>
+  <meta name="description" content="JML Studio — cinematic wedding films, brand & event videography. Your day, in motion. Enquire straight to WhatsApp." />
+  <meta property="og:title" content="JML Studio — Films in Motion" />
+  <meta property="og:description" content="Cinematic wedding films, brand & event videography." />
+  <meta property="og:image" content="assets/img/first-dance.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/studio.css" />
+  <noscript><style>.preloader{display:none}.site-header{transform:none!important}</style></noscript>
+</head>
+<body class="studio-body">
+
+  <!-- Film grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img class="preloader-logo" src="assets/logo.png" alt="" />
+      <div class="preloader-track"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <div class="preloader-count" id="preloaderCount">0%</div>
+    </div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="JML — back to portals">
+        <img class="brand-mark" src="assets/logo.png" alt="JML monogram" />
+        <span class="brand-name">JML<em>Studio</em></span>
+      </a>
+      <nav class="nav-pills" id="navPills" aria-label="Primary">
+        <a href="#reel">Showreel</a>
+        <a href="#services">What we film</a>
+        <a href="#work">Work</a>
+        <a href="photography.html" class="pill-ghost">Photography ↗</a>
+        <a href="#contact" class="pill-solid">Book Now</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#reel">Showreel</a>
+      <a href="#services">What we film</a>
+      <a href="#work">Work</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Book Now</a>
+      <a href="photography.html" class="mobile-cross">Photography ↗</a>
+    </nav>
+    <div class="mobile-menu-foot"><a href="mailto:jmlphotography24@gmail.com">jmlphotography24@gmail.com</a></div>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" style="background-image:url('assets/img/first-dance.jpg')"></div>
+      <div class="hero-scrim"></div>
+      <div class="letterbox letterbox-top" aria-hidden="true"></div>
+      <div class="letterbox letterbox-bot" aria-hidden="true"></div>
+
+      <span class="rec-badge" aria-hidden="true"><i></i> REC</span>
+      <span class="timecode" id="timecode" aria-hidden="true">00:00:00:00</span>
+
+      <div class="wrap hero-inner">
+        <p class="hero-kicker"><span>Cinematic videography studio</span></p>
+        <h1 class="hero-title">
+          <span class="line" data-split>STORIES</span>
+          <span class="line line-italic">in</span>
+          <span class="line" data-split>MOTION</span>
+        </h1>
+        <p class="hero-sub">Wedding films, brand &amp; event videography — crafted like cinema, made to be felt.</p>
+        <div class="hero-ctas">
+          <a class="btn-pill btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          <a class="btn-pill btn-outline-cream" href="#reel">Watch showreel <span class="cta-arrow">↓</span></a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#reel" aria-label="Scroll to showreel"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Wedding Films ✦ Highlight Reels ✦ Brand Films ✦ Events ✦ Music Videos ✦ Matric Dances ✦&nbsp;</span>
+        <span>Wedding Films ✦ Highlight Reels ✦ Brand Films ✦ Events ✦ Music Videos ✦ Matric Dances ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- SHOWREEL -->
+    <section class="section reel" id="reel">
+      <div class="wrap">
+        <h2 class="mega-title" data-split>SHOWREEL</h2>
+        <p class="section-sub">A glimpse of the stories we've captured in motion. Full films available on request.</p>
+
+        <button class="reel-frame" id="reelFrame" aria-label="Request our latest showreel">
+          <div class="reel-bg" style="background-image:url('assets/img/mountain-walk.jpg')"></div>
+          <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="reel-label">2026 Wedding Reel · 2:14</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="wrap">
+        <h2 class="mega-title" data-split>WHAT&nbsp;WE&nbsp;FILM</h2>
+        <div class="svc-grid">
+          <article class="svc-card"><span class="svc-num">01</span><h3>Wedding Films</h3><p>Cinematic highlight films &amp; full-length features that play back like a movie of your day.</p></article>
+          <article class="svc-card"><span class="svc-num">02</span><h3>Highlight Reels</h3><p>Punchy 60–90s edits, cut for social — the moments that made everyone cry &amp; cheer.</p></article>
+          <article class="svc-card"><span class="svc-num">03</span><h3>Event Coverage</h3><p>Conferences, launches, parties &amp; celebrations, documented start to finish.</p></article>
+          <article class="svc-card"><span class="svc-num">04</span><h3>Brand &amp; Commercial</h3><p>Promo films, product &amp; venue features and social content that sells the feeling.</p></article>
+          <article class="svc-card"><span class="svc-num">05</span><h3>Matric Dance Films</h3><p>Arrivals, the big entrance &amp; the after-party — the whole night, cinematically.</p></article>
+          <article class="svc-card"><span class="svc-num">06</span><h3>Music &amp; Social</h3><p>Music videos, reels &amp; vertical content built for the scroll.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / FILM FRAMES -->
+    <section class="section work" id="work">
+      <div class="wrap">
+        <div class="work-head">
+          <h2 class="mega-title" data-split>SELECTED&nbsp;FRAMES</h2>
+          <a class="btn-pill btn-outline-cream" id="workWa" href="#" target="_blank" rel="noopener">Request full films</a>
+        </div>
+      </div>
+      <div class="frames" id="frames">
+        <button class="frame"><img src="assets/img/venue-ceremony.jpg" alt="Ceremony" loading="lazy" /><span class="frame-tc">01 · Ceremony</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="frame"><img src="assets/img/first-dance.jpg" alt="First dance" loading="lazy" /><span class="frame-tc">02 · First Dance</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="frame"><img src="assets/img/bridal-party.jpg" alt="The bridal party" loading="lazy" /><span class="frame-tc">03 · The Party</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="frame"><img src="assets/img/garden-wide.jpg" alt="Portraits in the garden" loading="lazy" /><span class="frame-tc">04 · Portraits</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="frame"><img src="assets/img/laughing-couple.jpg" alt="Couple laughing" loading="lazy" /><span class="frame-tc">05 · Joy</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="frame"><img src="assets/img/groomsmen.jpg" alt="Getting ready" loading="lazy" /><span class="frame-tc">06 · Getting Ready</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section packages" id="packages">
+      <div class="wrap">
+        <h2 class="mega-title" data-split>FILM&nbsp;PACKAGES</h2>
+        <p class="section-sub">Starting points — every film is quoted around your day.</p>
+        <div class="pkg-grid">
+          <article class="pkg-card">
+            <span class="pkg-num">01</span><h3>Highlight</h3>
+            <p class="pkg-desc">The story in a cinematic 3–4 min film.</p>
+            <ul><li>Up to 6 hours coverage</li><li>3–4 min highlight film</li><li>Licensed music &amp; colour grade</li><li>Delivered in 4K</li></ul>
+            <a class="btn-pill btn-outline-cream pkg-cta" href="#contact">Enquire</a>
+          </article>
+          <article class="pkg-card pkg-card--featured">
+            <span class="pkg-badge">Most booked</span>
+            <span class="pkg-num">02</span><h3>Feature Film</h3>
+            <p class="pkg-desc">Full storytelling — highlight + long-form feature.</p>
+            <ul><li>Up to 10 hours coverage</li><li>Two cinematographers</li><li>Highlight + 15–25 min feature</li><li>Drone coverage included</li><li>Ceremony &amp; speeches in full</li></ul>
+            <a class="btn-pill btn-cream pkg-cta" href="#contact">Enquire</a>
+          </article>
+          <article class="pkg-card">
+            <span class="pkg-num">03</span><h3>Full Production</h3>
+            <p class="pkg-desc">Weekend film with everything, start to finish.</p>
+            <ul><li>Multi-day coverage</li><li>Same-day social teaser</li><li>Documentary + highlight edits</li><li>Photo + film combo available</li></ul>
+            <a class="btn-pill btn-outline-cream pkg-cta" href="#contact">Enquire</a>
+          </article>
+        </div>
+
+        <div class="process">
+          <div class="process-step"><span>01</span><h4>Brief</h4><p>Tell us your date, venue &amp; vibe.</p></div>
+          <div class="process-step"><span>02</span><h4>Shoot</h4><p>We film unobtrusively, in cinema quality.</p></div>
+          <div class="process-step"><span>03</span><h4>Edit</h4><p>Story-driven cut, colour grade &amp; sound.</p></div>
+          <div class="process-step"><span>04</span><h4>Deliver</h4><p>Your film, in 4K, ready to relive.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-left">
+          <h2 class="contact-title" data-split>LET'S&nbsp;ROLL</h2>
+          <p class="contact-note">Fill this in and it goes straight to our WhatsApp — we reply within 24 hours. Prefer email? That works too.</p>
+          <a class="contact-wa-line" id="contactWa" href="#" target="_blank" rel="noopener">WhatsApp · 069 938 4562</a>
+          <a class="contact-email" href="mailto:jmlphotography24@gmail.com">jmlphotography24@gmail.com</a>
+          <div class="socials">
+            <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="field"><label for="fName">Your names</label><input id="fName" name="name" type="text" placeholder="Alex &amp; Sam" required /></div>
+          <div class="field-row">
+            <div class="field"><label for="fDate">Date</label><input id="fDate" name="date" type="date" /></div>
+            <div class="field"><label for="fType">Film type</label>
+              <select id="fType" name="type">
+                <option>Wedding Film</option><option>Highlight Reel</option><option>Event Coverage</option><option>Brand / Commercial</option><option>Matric Dance</option><option>Music Video</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label>Add-ons</label>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="addon" value="Drone" /><span>Drone</span></label>
+              <label class="chip"><input type="checkbox" name="addon" value="Same-day teaser" /><span>Same-day teaser</span></label>
+              <label class="chip"><input type="checkbox" name="addon" value="Second shooter" /><span>Second shooter</span></label>
+              <label class="chip"><input type="checkbox" name="addon" value="Full feature film" /><span>Full feature film</span></label>
+              <label class="chip"><input type="checkbox" name="addon" value="Photo + film combo" /><span>Photo + film combo</span></label>
+            </div>
+          </div>
+          <div class="field"><label for="fMsg">Tell us about your day</label><textarea id="fMsg" name="message" rows="3" placeholder="Venue, guest count, the vibe you're after…"></textarea></div>
+          <div class="form-actions">
+            <button class="btn-pill btn-wa" type="submit">Send via WhatsApp <span class="cta-arrow">→</span></button>
+            <button class="btn-pill btn-outline-ink" type="button" id="emailBtn">Email instead</button>
+          </div>
+          <p class="form-hint">Your answers are pre-filled into a WhatsApp message to 069 938 4562.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <img class="footer-logo" src="assets/logo.png" alt="JML monogram" />
+      <nav class="footer-nav">
+        <a href="#reel">Showreel</a><a href="#services">What we film</a><a href="#work">Work</a><a href="#packages">Packages</a><a href="#contact">Contact</a><a href="photography.html">Photography ↗</a>
+      </nav>
+    </div>
+    <div class="footer-word" aria-hidden="true"><span data-split>STUDIO</span></div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="year">2026</span> JML Studio. Every frame reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Frame viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-prev" id="lbPrev" aria-label="Previous">←</button>
+    <div class="lb-stage">
+      <img class="lb-img" id="lbImg" src="" alt="" />
+      <div class="lb-note">Full film available on request — <a id="lbWa" href="#" target="_blank" rel="noopener">ask on WhatsApp</a></div>
+    </div>
+    <button class="lb-next" id="lbNext" aria-label="Next">→</button>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-fab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 .9-1 2.3s1 2.7 1.2 2.9c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 21.9c-1.7 0-3.4-.5-4.9-1.4l-.3-.2-3.6.9.9-3.5-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.4 6.8 6.7 2.5 12 2.5c2.6 0 5 1 6.8 2.8 1.8 1.8 2.8 4.2 2.8 6.7 0 5.3-4.3 9.6-9.6 9.6M20.5 3.5C18.3 1.2 15.3 0 12 0 5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4"/></svg>
+  </a>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/studio.js"></script>
+</body>
+</html>

@@ -20,6 +20,7 @@
   --ink-40:     rgba(18, 16, 13, .4);
   --bronze:     #A6845A;
   --green:      #2F5D44;
+  --wa:         #25D366;
 
   --font-display: "Archivo Black", "Archivo", sans-serif;
   --font-body:    "Archivo", sans-serif;
@@ -118,6 +119,8 @@ body.is-ready .site-header.is-hidden { transform: translateY(-110%); }
 .nav-pills a:hover { background: var(--ink); color: var(--cream); border-color: var(--ink); }
 .nav-pills a.pill-solid { background: var(--ink); color: var(--cream); border-color: var(--ink); }
 .nav-pills a.pill-solid:hover { background: var(--bronze); border-color: var(--bronze); }
+.nav-pills a.pill-ghost { border-style: dashed; }
+.mobile-nav a.mobile-cross { color: var(--bronze); }
 
 .menu-toggle {
   display: none; flex-direction: column; gap: 6px;
@@ -245,7 +248,9 @@ body.is-ready .site-header.is-hidden { transform: translateY(-110%); }
   font-size: clamp(40px, 8.5vw, 118px);
   line-height: .95; text-transform: uppercase; letter-spacing: -.01em;
   margin-bottom: clamp(30px, 4.5vw, 60px);
+  white-space: nowrap;
 }
+.portfolio-head .mega-title { flex-shrink: 0; }
 .mega-title--ink { color: var(--ink); margin-bottom: 0; }
 .section-sub { color: var(--cream-deep); max-width: 46ch; margin: -14px 0 clamp(30px, 4vw, 54px); font-size: 16px; }
 
@@ -374,6 +379,7 @@ body.is-ready .site-header.is-hidden { transform: translateY(-110%); }
   font-family: var(--font-display);
   font-size: clamp(40px, 6.5vw, 88px); line-height: .98; text-transform: uppercase;
   margin-bottom: 26px;
+  white-space: nowrap;
 }
 .contact-email {
   font-family: var(--font-accent); font-style: italic;
@@ -410,9 +416,28 @@ body.is-ready .site-header.is-hidden { transform: translateY(-110%); }
   outline: none; border-color: var(--bronze); background: rgba(232,221,199,.12);
 }
 .field textarea { resize: vertical; }
-.contact-form .btn-pill { border-color: var(--cream); color: var(--cream); align-self: stretch; }
-.contact-form .btn-pill:hover { background: var(--cream); color: var(--ink); }
+.contact-form .btn-pill { align-self: stretch; }
+.form-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.form-actions .btn-pill { flex: 1; min-width: 150px; align-self: auto; }
+.btn-wa { background: var(--wa); color: #05391a; border-color: var(--wa); }
+.btn-wa:hover { background: #1fbf5a; border-color: #1fbf5a; color: #05391a; }
+.contact-form .btn-pill--ink { border-color: rgba(232,221,199,.4); color: var(--cream); background: none; }
+.contact-form .btn-pill--ink:hover { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.contact-wa-line { display: block; font-family: var(--font-display); font-size: clamp(15px, 1.6vw, 19px); color: var(--wa); margin-bottom: 8px; }
 .form-hint { font-size: 12.5px; color: rgba(232,221,199,.5); text-align: center; }
+
+/* Floating WhatsApp button */
+.wa-fab {
+  position: fixed; right: clamp(16px, 3vw, 28px); bottom: clamp(16px, 3vw, 28px); z-index: 400;
+  width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: #fff;
+  display: grid; place-items: center; box-shadow: 0 12px 30px rgba(0,0,0,.28);
+  transition: transform .3s var(--ease-out), box-shadow .3s; animation: waPop .5s var(--ease-out) both;
+}
+.wa-fab:hover { transform: scale(1.08); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+.wa-fab svg { width: 30px; height: 30px; fill: #fff; }
+.wa-fab::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--wa); animation: waRing 2.4s ease-out infinite; }
+@keyframes waRing { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes waPop { from { transform: scale(0); } to { transform: scale(1); } }
 
 /* ─────────────────────────────── FOOTER */
 .site-footer { background: var(--ink); color: var(--cream); padding-top: clamp(48px, 7vw, 90px); overflow: hidden; }

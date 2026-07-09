@@ -50,9 +50,10 @@
     el.setAttribute("aria-hidden", "true");
     el.textContent = "";
     [...text].forEach((ch) => {
+      if (ch === " " || ch === " ") { el.appendChild(document.createTextNode(" ")); return; }
       const span = document.createElement("span");
       span.className = "ch";
-      span.textContent = ch === " " ? " " : ch;
+      span.textContent = ch;
       el.appendChild(span);
     });
   });
@@ -278,21 +279,34 @@
     if (e.key === "ArrowRight") openLightbox(current + 1);
   });
 
-  /* ───────────── Contact form → mailto ───────────── */
+  /* ───────────── WhatsApp wiring ───────────── */
+  const waIntro = "Hi JML Photography! I'd like to enquire about a shoot.";
+  if (window.JML) {
+    ["waFab", "contactWa"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.href = window.JML.waHref(waIntro);
+    });
+  }
+
+  /* ───────────── Contact form → WhatsApp / email ───────────── */
   const form = document.getElementById("contactForm");
+  function gather() {
+    const data = new FormData(form);
+    return [
+      ["Names", data.get("name")],
+      ["Date", data.get("date") || "TBC"],
+      ["Type", data.get("type")],
+      ["Story", data.get("message")],
+    ];
+  }
   form.addEventListener("submit", (e) => {
     e.preventDefault();
+    if (window.JML) window.JML.toWhatsApp("📸 New JML Photography enquiry", gather());
+  });
+  const emailBtn = document.getElementById("emailBtn");
+  if (emailBtn) emailBtn.addEventListener("click", () => {
     const data = new FormData(form);
-    const subject = `Enquiry: ${data.get("type")} — ${data.get("name")}`;
-    const body = [
-      `Names: ${data.get("name")}`,
-      `Date: ${data.get("date") || "TBC"}`,
-      `Type: ${data.get("type")}`,
-      "",
-      data.get("message"),
-    ].join("\n");
-    window.location.href =
-      `mailto:jmlphotography24@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (window.JML) window.JML.toEmail(`Enquiry: ${data.get("type")} — ${data.get("name")}`, "JML Photography enquiry", gather());
   });
 
   /* ───────────── Footer year ───────────── */
