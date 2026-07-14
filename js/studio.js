@@ -43,11 +43,14 @@
 
   /* WhatsApp wiring */
   const waIntro = "Hi JML Studio! I'd like to enquire about videography.";
+  const waReel = "Hi JML Studio! Could you send me your latest showreel / films?";
   if (window.JML) {
-    ["waFab", "heroWa", "workWa", "contactWa", "lbWa"].forEach((id) => {
+    ["waFab", "heroWa", "contactWa"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.href = window.JML.waHref(waIntro);
     });
+    const reelFrame = document.getElementById("reelFrame");
+    if (reelFrame) reelFrame.addEventListener("click", () => window.open(window.JML.waHref(waReel), "_blank", "noopener"));
   }
 
   /* Preloader */
@@ -87,7 +90,6 @@
   if (hasGSAP && hasST && !reduceMotion) {
     [
       [".svc-card", ".svc-grid"],
-      [".frame", ".frames"],
       [".pkg-card", ".pkg-grid"],
       [".process-step", ".process"],
       [".contact-left > *", ".contact-grid"],
@@ -108,8 +110,6 @@
       scrollTrigger: { trigger: ".footer-word", start: "top 95%" },
       yPercent: 100, opacity: 0, stagger: 0.04, duration: 0.9, ease: "power4.out",
     });
-    // hero parallax
-    gsap.to(".hero-bg", { yPercent: 18, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
   }
 
   /* Fake running timecode in hero */
@@ -158,49 +158,11 @@
     let rx = 0, ry = 0, tx = 0, ty = 0;
     window.addEventListener("mousemove", (e) => { tx = e.clientX; ty = e.clientY; dot.style.left = tx + "px"; dot.style.top = ty + "px"; });
     (function follow() { rx += (tx - rx) * 0.16; ry += (ty - ry) * 0.16; ring.style.left = rx + "px"; ring.style.top = ry + "px"; requestAnimationFrame(follow); })();
-    document.querySelectorAll("a, button, .frame").forEach((el) => {
+    document.querySelectorAll("a, button").forEach((el) => {
       el.addEventListener("mouseenter", () => ring.classList.add("is-hover"));
       el.addEventListener("mouseleave", () => ring.classList.remove("is-hover"));
     });
   }
-
-  /* Lightbox (frames + showreel) */
-  const lightbox = document.getElementById("lightbox");
-  const lbImg = document.getElementById("lbImg");
-  const frames = [...document.querySelectorAll("#frames .frame")];
-  const framesSrc = frames.map((f) => {
-    const img = f.querySelector("img");
-    return { src: img ? img.src : "", label: (f.querySelector(".frame-tc") || {}).textContent || "" };
-  });
-  let current = 0;
-  function openLb(i) {
-    current = (i + framesSrc.length) % framesSrc.length;
-    lbImg.src = framesSrc[current].src;
-    lbImg.alt = framesSrc[current].label;
-    lightbox.classList.add("is-open");
-    lightbox.setAttribute("aria-hidden", "false");
-    if (lenis) lenis.stop();
-    document.body.style.overflow = "hidden";
-  }
-  function closeLb() {
-    lightbox.classList.remove("is-open");
-    lightbox.setAttribute("aria-hidden", "true");
-    if (lenis) lenis.start();
-    document.body.style.overflow = "";
-  }
-  frames.forEach((f, i) => f.addEventListener("click", () => openLb(i)));
-  const reelFrame = document.getElementById("reelFrame");
-  if (reelFrame) reelFrame.addEventListener("click", () => openLb(0));
-  document.getElementById("lbClose").addEventListener("click", closeLb);
-  document.getElementById("lbPrev").addEventListener("click", () => openLb(current - 1));
-  document.getElementById("lbNext").addEventListener("click", () => openLb(current + 1));
-  lightbox.addEventListener("click", (e) => { if (e.target === lightbox || e.target.classList.contains("lb-stage")) closeLb(); });
-  window.addEventListener("keydown", (e) => {
-    if (!lightbox.classList.contains("is-open")) return;
-    if (e.key === "Escape") closeLb();
-    if (e.key === "ArrowLeft") openLb(current - 1);
-    if (e.key === "ArrowRight") openLb(current + 1);
-  });
 
   /* Contact form → WhatsApp / email */
   const form = document.getElementById("contactForm");

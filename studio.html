@@ -42,7 +42,7 @@
       <nav class="nav-pills" id="navPills" aria-label="Primary">
         <a href="#reel">Showreel</a>
         <a href="#services">What we film</a>
-        <a href="#work">Work</a>
+        <a href="#packages">Packages</a>
         <a href="photography.html" class="pill-ghost">Photography ↗</a>
         <a href="#contact" class="pill-solid">Book Now</a>
       </nav>
@@ -54,7 +54,6 @@
     <nav class="mobile-nav">
       <a href="#reel">Showreel</a>
       <a href="#services">What we film</a>
-      <a href="#work">Work</a>
       <a href="#packages">Packages</a>
       <a href="#contact">Book Now</a>
       <a href="photography.html" class="mobile-cross">Photography ↗</a>
@@ -66,8 +65,8 @@
 
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-bg" style="background-image:url('assets/img/first-dance.jpg')"></div>
-      <div class="hero-scrim"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-sheen" aria-hidden="true"></div>
       <div class="letterbox letterbox-top" aria-hidden="true"></div>
       <div class="letterbox letterbox-bot" aria-hidden="true"></div>
 
@@ -103,12 +102,16 @@
     <section class="section reel" id="reel">
       <div class="wrap">
         <h2 class="mega-title" data-split>SHOWREEL</h2>
-        <p class="section-sub">A glimpse of the stories we've captured in motion. Full films available on request.</p>
+        <p class="section-sub">Our 2026 reel is in the edit suite. Want an early look, or films from a specific style? Ask us — we'll send them straight over.</p>
 
-        <button class="reel-frame" id="reelFrame" aria-label="Request our latest showreel">
-          <div class="reel-bg" style="background-image:url('assets/img/mountain-walk.jpg')"></div>
+        <button class="reel-frame" id="reelFrame" aria-label="Request our showreel on WhatsApp">
+          <span class="reel-sheen" aria-hidden="true"></span>
+          <span class="reel-corner tl" aria-hidden="true"></span>
+          <span class="reel-corner tr" aria-hidden="true"></span>
+          <span class="reel-corner bl" aria-hidden="true"></span>
+          <span class="reel-corner br" aria-hidden="true"></span>
           <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          <span class="reel-label">2026 Wedding Reel · 2:14</span>
+          <span class="reel-label"><i class="reel-dot"></i> Showreel · request on WhatsApp</span>
         </button>
       </div>
     </section>
@@ -125,24 +128,6 @@
           <article class="svc-card"><span class="svc-num">05</span><h3>Matric Dance Films</h3><p>Arrivals, the big entrance &amp; the after-party — the whole night, cinematically.</p></article>
           <article class="svc-card"><span class="svc-num">06</span><h3>Music &amp; Social</h3><p>Music videos, reels &amp; vertical content built for the scroll.</p></article>
         </div>
-      </div>
-    </section>
-
-    <!-- WORK / FILM FRAMES -->
-    <section class="section work" id="work">
-      <div class="wrap">
-        <div class="work-head">
-          <h2 class="mega-title" data-split>SELECTED&nbsp;FRAMES</h2>
-          <a class="btn-pill btn-outline-cream" id="workWa" href="#" target="_blank" rel="noopener">Request full films</a>
-        </div>
-      </div>
-      <div class="frames" id="frames">
-        <button class="frame"><img src="assets/img/venue-ceremony.jpg" alt="Ceremony" loading="lazy" /><span class="frame-tc">01 · Ceremony</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-        <button class="frame"><img src="assets/img/first-dance.jpg" alt="First dance" loading="lazy" /><span class="frame-tc">02 · First Dance</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-        <button class="frame"><img src="assets/img/bridal-party.jpg" alt="The bridal party" loading="lazy" /><span class="frame-tc">03 · The Party</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-        <button class="frame"><img src="assets/img/garden-wide.jpg" alt="Portraits in the garden" loading="lazy" /><span class="frame-tc">04 · Portraits</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-        <button class="frame"><img src="assets/img/laughing-couple.jpg" alt="Couple laughing" loading="lazy" /><span class="frame-tc">05 · Joy</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-        <button class="frame"><img src="assets/img/groomsmen.jpg" alt="Getting ready" loading="lazy" /><span class="frame-tc">06 · Getting Ready</span><span class="frame-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
       </div>
     </section>
 
@@ -232,7 +217,7 @@
     <div class="wrap footer-top">
       <img class="footer-logo" src="assets/logo.png" alt="JML monogram" />
       <nav class="footer-nav">
-        <a href="#reel">Showreel</a><a href="#services">What we film</a><a href="#work">Work</a><a href="#packages">Packages</a><a href="#contact">Contact</a><a href="photography.html">Photography ↗</a>
+        <a href="#reel">Showreel</a><a href="#services">What we film</a><a href="#packages">Packages</a><a href="#contact">Contact</a><a href="photography.html">Photography ↗</a>
       </nav>
     </div>
     <div class="footer-word" aria-hidden="true"><span data-split>STUDIO</span></div>
@@ -241,17 +226,6 @@
       <a href="#top" class="back-top">Back to top ↑</a>
     </div>
   </footer>
-
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Frame viewer">
-    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
-    <button class="lb-prev" id="lbPrev" aria-label="Previous">←</button>
-    <div class="lb-stage">
-      <img class="lb-img" id="lbImg" src="" alt="" />
-      <div class="lb-note">Full film available on request — <a id="lbWa" href="#" target="_blank" rel="noopener">ask on WhatsApp</a></div>
-    </div>
-    <button class="lb-next" id="lbNext" aria-label="Next">→</button>
-  </div>
 
   <!-- Floating WhatsApp -->
   <a class="wa-fab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
